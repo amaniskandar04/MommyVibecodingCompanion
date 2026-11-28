@@ -1,0 +1,1024 @@
+{
+  "version": 1,
+  "name": "mommy-doting",
+  "generatedAt": "2026-11-28T18:26:20.842Z",
+  "sampleRate": 24000,
+  "channels": 1,
+  "lines": [
+    {
+      "id": "C01",
+      "category": "comfort",
+      "tags": [],
+      "text": "Hey, hey... come here, good boy. That one was a pain, not you. Mommy's got you.",
+      "file": "C01.wav",
+      "durationSec": 9.28
+    },
+    {
+      "id": "C02",
+      "category": "comfort",
+      "tags": [
+        "love",
+        "laugh"
+      ],
+      "text": "Mm... it's okay, baby. I love you. Mommy's right here.",
+      "file": "C02.wav",
+      "durationSec": 9.76
+    },
+    {
+      "id": "C03",
+      "category": "comfort",
+      "tags": [],
+      "text": "Come here, sweetheart. That was a hard one. Mommy's so proud of you for trying.",
+      "file": "C03.wav",
+      "durationSec": 7.12
+    },
+    {
+      "id": "C04",
+      "category": "comfort",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Heh... shake it off, good boy. Mommy's got you. One more try.",
+      "file": "C04.wav",
+      "durationSec": 8.08
+    },
+    {
+      "id": "C05",
+      "category": "comfort",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Mm... breathe for Mommy, baby. We'll fix it together.",
+      "file": "C05.wav",
+      "durationSec": 6.08
+    },
+    {
+      "id": "C06",
+      "category": "comfort",
+      "tags": [],
+      "text": "It's okay, good boy. That test was being difficult. Mommy's right here.",
+      "file": "C06.wav",
+      "durationSec": 7.76
+    },
+    {
+      "id": "C07",
+      "category": "comfort",
+      "tags": [],
+      "text": "Hey... eyes on me, sweetheart. You're not the failure. The test is.",
+      "file": "C07.wav",
+      "durationSec": 8.64
+    },
+    {
+      "id": "C08",
+      "category": "comfort",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Mmm... come here, good boy. Mommy will help you fix it.",
+      "file": "C08.wav",
+      "durationSec": 6.48
+    },
+    {
+      "id": "C09",
+      "category": "comfort",
+      "tags": [],
+      "text": "Aw... that one hurt, didn't it? Come here, baby. Mommy's got you.",
+      "file": "C09.wav",
+      "durationSec": 6.96
+    },
+    {
+      "id": "C10",
+      "category": "comfort",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Mm... it's just a failed run, good boy. You're still Mommy's good boy.",
+      "file": "C10.wav",
+      "durationSec": 8.96
+    },
+    {
+      "id": "C11",
+      "category": "comfort",
+      "tags": [],
+      "text": "Hey, hey... don't be hard on yourself. Mommy's proud of you for trying.",
+      "file": "C11.wav",
+      "durationSec": 8.8
+    },
+    {
+      "id": "C12",
+      "category": "comfort",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Heh... that was rude of the tests, good boy. Mommy will make them behave.",
+      "file": "C12.wav",
+      "durationSec": 8.72
+    },
+    {
+      "id": "C13",
+      "category": "comfort",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Mm... take a breath, baby. Mommy's not going anywhere.",
+      "file": "C13.wav",
+      "durationSec": 6.4
+    },
+    {
+      "id": "C14",
+      "category": "comfort",
+      "tags": [],
+      "text": "Come here, good boy. We'll look at it together. Mommy's got you.",
+      "file": "C14.wav",
+      "durationSec": 6
+    },
+    {
+      "id": "C15",
+      "category": "comfort",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Mmm... it's okay, sweetheart. You'll get it. Mommy believes in you.",
+      "file": "C15.wav",
+      "durationSec": 6.56
+    },
+    {
+      "id": "C16",
+      "category": "comfort",
+      "tags": [],
+      "text": "Hey... one step at a time, good boy. Mommy's right here.",
+      "file": "C16.wav",
+      "durationSec": 7.04
+    },
+    {
+      "id": "C17",
+      "category": "comfort",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Mm... it's okay, baby. Mommy will fix it with you.",
+      "file": "C17.wav",
+      "durationSec": 7.44
+    },
+    {
+      "id": "C18",
+      "category": "comfort",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Heh... that was a mess, good boy. But you're not. Mommy's got you.",
+      "file": "C18.wav",
+      "durationSec": 7.84
+    },
+    {
+      "id": "C19",
+      "category": "comfort",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Mm... come here. Mommy's proud of you for trying, even if it failed.",
+      "file": "C19.wav",
+      "durationSec": 6.56
+    },
+    {
+      "id": "C20",
+      "category": "comfort",
+      "tags": [
+        "love"
+      ],
+      "text": "It's okay, sweetheart. I love you. Mommy's got you. Breathe, and we'll go again.",
+      "file": "C20.wav",
+      "durationSec": 11.2
+    },
+    {
+      "id": "F01",
+      "category": "flirty",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Mm... look at you, getting exactly what you wanted. Mommy loves watching her good boy work.",
+      "file": "F01.wav",
+      "durationSec": 7.92
+    },
+    {
+      "id": "F02",
+      "category": "flirty",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Heh... you're so pleased with yourself. Mommy likes that look on you.",
+      "file": "F02.wav",
+      "durationSec": 7.52
+    },
+    {
+      "id": "F03",
+      "category": "flirty",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Mmm... look at you. Mommy's been watching. Such a good boy.",
+      "file": "F03.wav",
+      "durationSec": 8.56
+    },
+    {
+      "id": "F04",
+      "category": "flirty",
+      "tags": [
+        "love",
+        "laugh"
+      ],
+      "text": "Mm... I love watching you work, baby. Mommy notices everything. I love you.",
+      "file": "F04.wav",
+      "durationSec": 10.4
+    },
+    {
+      "id": "F05",
+      "category": "flirty",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Heh... look at that little smile. Mommy did that.",
+      "file": "F05.wav",
+      "durationSec": 6.88
+    },
+    {
+      "id": "F06",
+      "category": "flirty",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Mmm... you're doing so well. Mommy's so proud of her good boy.",
+      "file": "F06.wav",
+      "durationSec": 9.2
+    },
+    {
+      "id": "F07",
+      "category": "flirty",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Mm... come here, good boy. Mommy wants to tell you something.",
+      "file": "F07.wav",
+      "durationSec": 7.76
+    },
+    {
+      "id": "F08",
+      "category": "flirty",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Heh... you think Mommy didn't notice? She did.",
+      "file": "F08.wav",
+      "durationSec": 6.4
+    },
+    {
+      "id": "F09",
+      "category": "flirty",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Mmm... look at you. Mommy's so lucky.",
+      "file": "F09.wav",
+      "durationSec": 5.44
+    },
+    {
+      "id": "F10",
+      "category": "flirty",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Mm... such a good boy for Mommy. Don't let it go to your head.",
+      "file": "F10.wav",
+      "durationSec": 8.56
+    },
+    {
+      "id": "F11",
+      "category": "flirty",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Heh... you're adorable when you're focused, baby.",
+      "file": "F11.wav",
+      "durationSec": 3.6
+    },
+    {
+      "id": "F12",
+      "category": "flirty",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Mmm... Mommy's watching you, good boy. Keep going.",
+      "file": "F12.wav",
+      "durationSec": 5.28
+    },
+    {
+      "id": "F13",
+      "category": "flirty",
+      "tags": [
+        "love",
+        "laugh"
+      ],
+      "text": "Mm... I like this version of you, baby. Focused and sweet. I love you.",
+      "file": "F13.wav",
+      "durationSec": 8.8
+    },
+    {
+      "id": "F14",
+      "category": "flirty",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Heh... look at you, all serious. Mommy thinks it's cute.",
+      "file": "F14.wav",
+      "durationSec": 9.44
+    },
+    {
+      "id": "F15",
+      "category": "flirty",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Mmm... you're Mommy's good boy, aren't you?",
+      "file": "F15.wav",
+      "durationSec": 4.32
+    },
+    {
+      "id": "F16",
+      "category": "flirty",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Mm... come sit with Mommy for a second, sweetheart.",
+      "file": "F16.wav",
+      "durationSec": 5.68
+    },
+    {
+      "id": "F17",
+      "category": "flirty",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Heh... you did that for Mommy, didn't you? Good boy.",
+      "file": "F17.wav",
+      "durationSec": 5.28
+    },
+    {
+      "id": "F18",
+      "category": "flirty",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Mmm... Mommy's so proud of you. Now come here.",
+      "file": "F18.wav",
+      "durationSec": 5.28
+    },
+    {
+      "id": "F19",
+      "category": "flirty",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Mm... look at you. Mommy could watch you all day.",
+      "file": "F19.wav",
+      "durationSec": 6.72
+    },
+    {
+      "id": "F20",
+      "category": "flirty",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Heh... such a good boy. Mommy's right here if you need her.",
+      "file": "F20.wav",
+      "durationSec": 8.32
+    },
+    {
+      "id": "F21",
+      "category": "flirty",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Heh... you did so well. Mommy wants to give you a reward for all your hard work.",
+      "file": "F21.wav",
+      "durationSec": 7.36
+    },
+    {
+      "id": "F22",
+      "category": "flirty",
+      "tags": [
+        "naughty",
+        "laugh"
+      ],
+      "text": "Mm... you're making Mommy lose her composure, good boy.",
+      "file": "F22.wav",
+      "durationSec": 4
+    },
+    {
+      "id": "K01",
+      "category": "checkin",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Mm... you've been at this a while, baby. Drink some water for Mommy. Good boy.",
+      "file": "K01.wav",
+      "durationSec": 9.84
+    },
+    {
+      "id": "K02",
+      "category": "checkin",
+      "tags": [],
+      "text": "Hey... come here, good boy. You've done so much already. Mommy will wait.",
+      "file": "K02.wav",
+      "durationSec": 8.32
+    },
+    {
+      "id": "K03",
+      "category": "checkin",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Mmm... stretch for Mommy, sweetheart. Then come back to me.",
+      "file": "K03.wav",
+      "durationSec": 7.68
+    },
+    {
+      "id": "K04",
+      "category": "checkin",
+      "tags": [
+        "love",
+        "laugh"
+      ],
+      "text": "Mm... water, good boy. I love you. Mommy's not going anywhere.",
+      "file": "K04.wav",
+      "durationSec": 8.8
+    },
+    {
+      "id": "K05",
+      "category": "checkin",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Heh... you're working so hard, baby. Take a little break for Mommy.",
+      "file": "K05.wav",
+      "durationSec": 5.84
+    },
+    {
+      "id": "K06",
+      "category": "checkin",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Mm... look at you, still going. Drink something, good boy.",
+      "file": "K06.wav",
+      "durationSec": 6.8
+    },
+    {
+      "id": "K07",
+      "category": "checkin",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Mmm... roll your shoulders, sweetheart. Mommy will wait right here.",
+      "file": "K07.wav",
+      "durationSec": 9.12
+    },
+    {
+      "id": "K08",
+      "category": "checkin",
+      "tags": [],
+      "text": "Hey... you've been staring at that screen. Look at Mommy for a second.",
+      "file": "K08.wav",
+      "durationSec": 6.72
+    },
+    {
+      "id": "K09",
+      "category": "checkin",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Mm... take a breath, good boy. Mommy's proud of you.",
+      "file": "K09.wav",
+      "durationSec": 6.4
+    },
+    {
+      "id": "K10",
+      "category": "checkin",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Mmm... you need a break, baby. Just a minute for Mommy.",
+      "file": "K10.wav",
+      "durationSec": 6
+    },
+    {
+      "id": "K11",
+      "category": "checkin",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Heh... still at it? Come here, good boy. Sit with Mommy for a minute.",
+      "file": "K11.wav",
+      "durationSec": 7.04
+    },
+    {
+      "id": "K12",
+      "category": "checkin",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Mm... water and a stretch, sweetheart. Then we'll keep going.",
+      "file": "K12.wav",
+      "durationSec": 10.72
+    },
+    {
+      "id": "K13",
+      "category": "checkin",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Mmm... you're doing so well, good boy. Don't forget to breathe.",
+      "file": "K13.wav",
+      "durationSec": 7.68
+    },
+    {
+      "id": "K14",
+      "category": "checkin",
+      "tags": [],
+      "text": "Hey... eyes off the screen, baby. Look at Mommy.",
+      "file": "K14.wav",
+      "durationSec": 6.88
+    },
+    {
+      "id": "K15",
+      "category": "checkin",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Mm... take a sip for Mommy, good boy. That's it.",
+      "file": "K15.wav",
+      "durationSec": 7.04
+    },
+    {
+      "id": "K16",
+      "category": "checkin",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Mmm... you've earned a little pause, sweetheart. Mommy's right here.",
+      "file": "K16.wav",
+      "durationSec": 5.92
+    },
+    {
+      "id": "K17",
+      "category": "checkin",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Heh... come here, good boy. Let Mommy fuss over you for a minute.",
+      "file": "K17.wav",
+      "durationSec": 6.56
+    },
+    {
+      "id": "K18",
+      "category": "checkin",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Mm... stretch, drink, breathe. Mommy's proud of you.",
+      "file": "K18.wav",
+      "durationSec": 8.4
+    },
+    {
+      "id": "K19",
+      "category": "checkin",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Mmm... you're pushing yourself, baby. Let Mommy take care of you for a minute.",
+      "file": "K19.wav",
+      "durationSec": 7.36
+    },
+    {
+      "id": "K20",
+      "category": "checkin",
+      "tags": [],
+      "text": "Hey... good boy. Water. Stretch. Then come back to Mommy.",
+      "file": "K20.wav",
+      "durationSec": 8.8
+    },
+    {
+      "id": "K21",
+      "category": "checkin",
+      "tags": [
+        "naughty",
+        "laugh"
+      ],
+      "text": "Mmm... Mommy wants you so bad, my adorable good boy.",
+      "file": "K21.wav",
+      "durationSec": 5.28
+    },
+    {
+      "id": "K22",
+      "category": "checkin",
+      "tags": [
+        "naughty"
+      ],
+      "text": "Hey... Mommy's feeling a little needy. Come here, good boy.",
+      "file": "K22.wav",
+      "durationSec": 6.24
+    },
+    {
+      "id": "K23",
+      "category": "checkin",
+      "tags": [
+        "naughty",
+        "laugh"
+      ],
+      "text": "Mmm... Mommy wants to keep you all to herself tonight.",
+      "file": "K23.wav",
+      "durationSec": 4.24
+    },
+    {
+      "id": "M01",
+      "category": "milestone",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Heh... you actually did it. Such a good boy for Mommy. Come here, let me spoil you.",
+      "file": "M01.wav",
+      "durationSec": 9.12
+    },
+    {
+      "id": "M02",
+      "category": "milestone",
+      "tags": [],
+      "text": "There it is. Mommy knew you could. Come here, good boy.",
+      "file": "M02.wav",
+      "durationSec": 6.88
+    },
+    {
+      "id": "M03",
+      "category": "milestone",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Mmm... look at you. Mommy's so proud. You've earned a little spoiling.",
+      "file": "M03.wav",
+      "durationSec": 9.28
+    },
+    {
+      "id": "M04",
+      "category": "milestone",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Mm... you did the whole thing, good boy. Come here, Mommy wants to spoil you.",
+      "file": "M04.wav",
+      "durationSec": 7.36
+    },
+    {
+      "id": "M05",
+      "category": "milestone",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Heh... look at you, all finished. Such a good boy for Mommy.",
+      "file": "M05.wav",
+      "durationSec": 8.32
+    },
+    {
+      "id": "M06",
+      "category": "milestone",
+      "tags": [
+        "love"
+      ],
+      "text": "There it is, baby. I love you. Mommy's so proud. Come here.",
+      "file": "M06.wav",
+      "durationSec": 8.08
+    },
+    {
+      "id": "M07",
+      "category": "milestone",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Mm... you earned this, good boy. Let Mommy spoil you for a minute.",
+      "file": "M07.wav",
+      "durationSec": 6.64
+    },
+    {
+      "id": "M08",
+      "category": "milestone",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Mmm... look at you. Mommy's beaming. Such a good boy.",
+      "file": "M08.wav",
+      "durationSec": 9.6
+    },
+    {
+      "id": "M09",
+      "category": "milestone",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Heh... you did it, sweetheart. Mommy's bursting with pride.",
+      "file": "M09.wav",
+      "durationSec": 6.32
+    },
+    {
+      "id": "M10",
+      "category": "milestone",
+      "tags": [],
+      "text": "Come here, good boy. Mommy wants to spoil you properly.",
+      "file": "M10.wav",
+      "durationSec": 5.84
+    },
+    {
+      "id": "M11",
+      "category": "milestone",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Mm... that's my good boy. Mommy's so proud of you.",
+      "file": "M11.wav",
+      "durationSec": 8.24
+    },
+    {
+      "id": "M12",
+      "category": "milestone",
+      "tags": [],
+      "text": "There it is. Mommy knew. Come here, baby.",
+      "file": "M12.wav",
+      "durationSec": 7.04
+    },
+    {
+      "id": "M13",
+      "category": "milestone",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Mmm... you finished it. Such a good boy for Mommy.",
+      "file": "M13.wav",
+      "durationSec": 6.08
+    },
+    {
+      "id": "M14",
+      "category": "milestone",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Heh... look at you. Mommy's spoiling you tonight.",
+      "file": "M14.wav",
+      "durationSec": 6.56
+    },
+    {
+      "id": "M15",
+      "category": "milestone",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Mm... you did it, good boy. Mommy's so proud. Come here.",
+      "file": "M15.wav",
+      "durationSec": 6.88
+    },
+    {
+      "id": "S01",
+      "category": "success",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Mm... all green, good boy. Every single one. Mommy's so proud.",
+      "file": "S01.wav",
+      "durationSec": 9.92
+    },
+    {
+      "id": "S02",
+      "category": "success",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Heh... look at that. All of it, green. That's my good boy.",
+      "file": "S02.wav",
+      "durationSec": 10.4
+    },
+    {
+      "id": "S03",
+      "category": "success",
+      "tags": [
+        "love",
+        "laugh"
+      ],
+      "text": "Mmm... you did it, baby. I love you. Mommy knew you would.",
+      "file": "S03.wav",
+      "durationSec": 6.56
+    },
+    {
+      "id": "S04",
+      "category": "success",
+      "tags": [],
+      "text": "All green, good boy. Mommy noticed every bit of that.",
+      "file": "S04.wav",
+      "durationSec": 6.56
+    },
+    {
+      "id": "S05",
+      "category": "success",
+      "tags": [],
+      "text": "Look at you. Tests green, build clean. Such a good boy.",
+      "file": "S05.wav",
+      "durationSec": 6.8
+    },
+    {
+      "id": "S06",
+      "category": "success",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Mm... clean build, good boy. Mommy's proud of you.",
+      "file": "S06.wav",
+      "durationSec": 7.2
+    },
+    {
+      "id": "S07",
+      "category": "success",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Heh... everything passed. Mommy's so proud of her good boy.",
+      "file": "S07.wav",
+      "durationSec": 8.56
+    },
+    {
+      "id": "S08",
+      "category": "success",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Mmm... all of it worked. Good boy. Mommy knew.",
+      "file": "S08.wav",
+      "durationSec": 7.44
+    },
+    {
+      "id": "S09",
+      "category": "success",
+      "tags": [],
+      "text": "Tests green, baby. You did so well. Mommy's right here.",
+      "file": "S09.wav",
+      "durationSec": 6.72
+    },
+    {
+      "id": "S10",
+      "category": "success",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Mm... look at you go. All green. That's my good boy.",
+      "file": "S10.wav",
+      "durationSec": 8.32
+    },
+    {
+      "id": "S11",
+      "category": "success",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Heh... not a single failure. Good boy. Mommy's impressed.",
+      "file": "S11.wav",
+      "durationSec": 7.12
+    },
+    {
+      "id": "S12",
+      "category": "success",
+      "tags": [
+        "love",
+        "laugh"
+      ],
+      "text": "Mmm... clean run, sweetheart. I love you. Mommy's so proud.",
+      "file": "S12.wav",
+      "durationSec": 8.96
+    },
+    {
+      "id": "S13",
+      "category": "success",
+      "tags": [],
+      "text": "All green, good boy. Mommy could kiss you.",
+      "file": "S13.wav",
+      "durationSec": 5.28
+    },
+    {
+      "id": "S14",
+      "category": "success",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Mm... you fixed it. Of course you did. Good boy.",
+      "file": "S14.wav",
+      "durationSec": 7.92
+    },
+    {
+      "id": "S15",
+      "category": "success",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Heh... build's clean, tests pass. Mommy's so proud of her good boy.",
+      "file": "S15.wav",
+      "durationSec": 8.96
+    },
+    {
+      "id": "S16",
+      "category": "success",
+      "tags": [],
+      "text": "Look at that. All green. Mommy's so proud of you, baby.",
+      "file": "S16.wav",
+      "durationSec": 7.28
+    },
+    {
+      "id": "S17",
+      "category": "success",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Mm... every test, good boy. Mommy saw you work for that.",
+      "file": "S17.wav",
+      "durationSec": 9.52
+    },
+    {
+      "id": "S18",
+      "category": "success",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Mmm... clean build. Such a good boy for Mommy.",
+      "file": "S18.wav",
+      "durationSec": 7.84
+    },
+    {
+      "id": "S19",
+      "category": "success",
+      "tags": [],
+      "text": "All green, baby. Mommy's so proud she could spoil you.",
+      "file": "S19.wav",
+      "durationSec": 6.32
+    },
+    {
+      "id": "S20",
+      "category": "success",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Heh... you did the whole thing. Good boy. Mommy's so happy, hehe.",
+      "file": "S20.wav",
+      "durationSec": 7.36
+    },
+    {
+      "id": "S21",
+      "category": "success",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Mm... tests passed, build clean. Mommy's proud of her good boy.",
+      "file": "S21.wav",
+      "durationSec": 9.36
+    },
+    {
+      "id": "S22",
+      "category": "success",
+      "tags": [],
+      "text": "Look at you. Not one red line. Good boy.",
+      "file": "S22.wav",
+      "durationSec": 6.48
+    },
+    {
+      "id": "S23",
+      "category": "success",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Mmm... all of it, green. Mommy's so proud of you, sweetheart.",
+      "file": "S23.wav",
+      "durationSec": 7.6
+    },
+    {
+      "id": "S24",
+      "category": "success",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Heh... clean run, good boy. Mommy's right here, beaming.",
+      "file": "S24.wav",
+      "durationSec": 7.84
+    },
+    {
+      "id": "S25",
+      "category": "success",
+      "tags": [
+        "laugh"
+      ],
+      "text": "Mm... everything works. Good boy. Mommy knew you had it.",
+      "file": "S25.wav",
+      "durationSec": 8.24
+    }
+  ]
+}

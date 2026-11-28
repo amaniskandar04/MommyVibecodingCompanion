@@ -1,0 +1,26 @@
+{
+    "name":  "mommyvibecode",
+    "version":  "0.1.0",
+    "private":  true,
+    "description":  "Flirty voice encouragement for OpenCode, spoken inside VS Code.",
+    "workspaces":  [
+                       "packages/*"
+                   ],
+    "scripts":  {
+                    "build":  "npm run build --workspace mommyvibes",
+                    "typecheck":  "tsc -p packages/core/tsconfig.json --noEmit \u0026\u0026 tsc -p packages/extension/tsconfig.json --noEmit",
+                    "test":  "vitest run",
+                    "package":  "npm run build \u0026\u0026 node scripts/package-extension.mjs",
+                    "render":  "npm run render --workspace mommyvibes-voice-renderer"
+                },
+    "devDependencies":  {
+                            "@types/node":  "^22.10.2",
+                            "@types/vscode":  "^1.146.0",
+                            "esbuild":  "^0.28.2",
+                            "jsonc-parser":  "^3.3.1",
+                            "onnxruntime-node":  "1.31.1",
+                            "pocket-tts":  "1.0.0",
+                            "typescript":  "^5.9.0",
+                            "vitest":  "^5.1.2"
+                        }
+}

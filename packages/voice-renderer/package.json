@@ -1,0 +1,14 @@
+{
+  "name": "mommyvibes-voice-renderer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Offline Pocket TTS renderer for the Mommy Vibes voice pack.",
+  "scripts": {
+    "render": "node render.mjs"
+  },
+  "dependencies": {
+    "onnxruntime-node": "1.31.1",
+    "pocket-tts": "1.0.0"
+  }
+}

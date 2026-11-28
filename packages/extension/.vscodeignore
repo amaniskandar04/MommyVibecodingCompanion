@@ -1,0 +1,9 @@
+src/**
+**/*.map
+**/*.ts
+!dist/**
+tsconfig.json
+esbuild.mjs
+.vscode/**
+.gitignore
+**/node_modules/.cache/**

@@ -1,0 +1,144 @@
+{
+    "name":  "mommyvibes",
+    "displayName":  "Mommy Vibes",
+    "description":  "Flirty, local voice encouragement for your OpenCode sessions.",
+    "version":  "0.1.0",
+    "private":  true,
+    "license":  "MIT",
+    "engines":  {
+                    "vscode":  "^1.146.0"
+                },
+    "extensionKind":  [
+                          "ui"
+                      ],
+    "main":  "./dist/extension.js",
+    "activationEvents":  [
+                             "onStartupFinished"
+                         ],
+    "contributes":  {
+                        "commands":  [
+                                         {
+                                             "command":  "mommyvibes.showMenu",
+                                             "title":  "Menu",
+                                             "category":  "Mommy Vibes"
+                                         },
+                                         {
+                                             "command":  "mommyvibes.toggle",
+                                             "title":  "Toggle Mommy",
+                                             "category":  "Mommy Vibes"
+                                         },
+                                         {
+                                             "command":  "mommyvibes.mute",
+                                             "title":  "Mute for 1 Hour",
+                                             "category":  "Mommy Vibes"
+                                         },
+                                         {
+                                             "command":  "mommyvibes.testVoice",
+                                             "title":  "Test Voice Pack",
+                                             "category":  "Mommy Vibes"
+                                         },
+                                         {
+                                             "command":  "mommyvibes.speakLast",
+                                             "title":  "Replay Last Pack",
+                                             "category":  "Mommy Vibes"
+                                         },
+                                         {
+                                             "command":  "mommyvibes.simulate",
+                                             "title":  "Simulate a Voice Pack",
+                                             "category":  "Mommy Vibes"
+                                         },
+                                         {
+                                             "command":  "mommyvibes.installBridge",
+                                             "title":  "Install OpenCode Bridge",
+                                             "category":  "Mommy Vibes"
+                                         },
+                                         {
+                                             "command":  "mommyvibes.openTranscript",
+                                             "title":  "Open Transcript",
+                                             "category":  "Mommy Vibes"
+                                         }
+                                     ],
+                        "configuration":  {
+                                              "title":  "Mommy Vibes",
+                                              "properties":  {
+                                                                 "mommyvibes.enabled":  {
+                                                                                            "type":  "boolean",
+                                                                                            "default":  true,
+                                                                                            "description":  "Play voice packs."
+                                                                                        },
+                                                                 "mommyvibes.triggerMode":  {
+                                                                                                "type":  "string",
+                                                                                                "enum":  [
+                                                                                                             "every-turn",
+                                                                                                             "notable"
+                                                                                                         ],
+                                                                                                "enumDescriptions":  [
+                                                                                                                         "Play a pack after every completed turn.",
+                                                                                                                         "Only on notable turns (tests/builds/milestones/failures)."
+                                                                                                                     ],
+                                                                                                "default":  "every-turn",
+                                                                                                "description":  "When to play a pack."
+                                                                                            },
+                                                                 "mommyvibes.linesPerPrompt":  {
+                                                                                                   "type":  "number",
+                                                                                                   "default":  3,
+                                                                                                   "minimum":  1,
+                                                                                                   "maximum":  5,
+                                                                                                   "description":  "How many preset lines to play per pack."
+                                                                                               },
+                                                                 "mommyvibes.gapMs":  {
+                                                                                          "type":  "number",
+                                                                                          "default":  400,
+                                                                                          "minimum":  0,
+                                                                                          "maximum":  3000,
+                                                                                          "description":  "Gap between lines in a pack."
+                                                                                      },
+                                                                 "mommyvibes.naughtyChance":  {
+                                                                                                  "type":  "number",
+                                                                                                  "default":  0.15,
+                                                                                                  "minimum":  0,
+                                                                                                  "maximum":  1,
+                                                                                                  "description":  "Chance a pack includes a naughty line (at most one per pack)."
+                                                                                              },
+                                                                 "mommyvibes.speakWhenUnfocused":  {
+                                                                                                       "type":  "boolean",
+                                                                                                       "default":  true,
+                                                                                                       "description":  "Play packs while the VS Code window is not focused."
+                                                                                                   }
+                                                             }
+                                          }
+                    },
+    "scripts":  {
+                    "build":  "node esbuild.mjs",
+                    "watch":  "node esbuild.mjs --watch",
+                    "package":  "npm run build \u0026\u0026 node ../../scripts/package-extension.mjs"
+                },
+    "dependencies":  {
+                         "jsonc-parser":  "^3.3.1"
+                     },
+    "devDependencies":  {
+                            "@mommyvibes/core":  "0.1.0",
+                            "@types/vscode":  "^1.146.0",
+                            "typescript":  "^5.9.0"
+                        },
+    "publisher":  "amaniskandar04",
+    "repository":  {
+                       "type":  "git",
+                       "url":  "https://github.com/amaniskandar04/MommyVibecodingCompanion.git"
+                   },
+    "bugs":  {
+                 "url":  "https://github.com/amaniskandar04/MommyVibecodingCompanion/issues"
+             },
+    "homepage":  "https://github.com/amaniskandar04/MommyVibecodingCompanion#readme",
+    "keywords":  [
+                     "opencode",
+                     "voice",
+                     "motivation",
+                     "companion",
+                     "tts",
+                     "voice-pack"
+                 ],
+    "categories":  [
+                       "Other"
+                   ]
+}

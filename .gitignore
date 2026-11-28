@@ -1,0 +1,12 @@
+node_modules/
+dist/
+_models/
+_spike/
+_inspect/
+_package/
+assets/voice/*.wav
+Audio.wav
+packages/voice-renderer/reference/
+*.vsix
+.env
+.DS_Store
