@@ -12,6 +12,7 @@ import {
 } from "@mommyvibes/core";
 import { readConfig, readTriggerMode, syncSettingsFile, touchHeartbeat } from "./config";
 import { bridgeStatus, installBridge } from "./bridge";
+import { agentHookStatus, codexHooksFile, installAgentHook, removeAgentHooks, type AgentTool } from "./agents";
 import { ensureDirs, spoolDir } from "./paths";
 import { watchEvents } from "./spool";
 import { Player } from "./audio/player";
@@ -158,6 +159,9 @@ export class MommyController implements vscode.Disposable {
     register("mommyvibes.speakLast", () => this.speakLast());
     register("mommyvibes.simulate", () => this.simulate());
     register("mommyvibes.installBridge", () => this.installBridge());
+    register("mommyvibes.installClaudeHook", () => this.installAgentHook("claude-code"));
+    register("mommyvibes.installCodexHook", () => this.installAgentHook("codex"));
+    register("mommyvibes.removeAgentHooks", () => this.removeAgentHooks());
     register("mommyvibes.openTranscript", () => this.output.show(true));
   }
 
@@ -307,6 +311,39 @@ export class MommyController implements vscode.Disposable {
     }
   }
 
+  private async installAgentHook(tool: AgentTool): Promise<void> {
+    const label = tool === "claude-code" ? "Claude Code" : "Codex";
+    try {
+      const file = await installAgentHook(this.context, tool);
+      this.log(`${label} hook installed in ${file}`);
+      const followUp =
+        tool === "codex"
+          ? " In Codex, run /hooks once and trust the Mommy Vibes hook."
+          : " Start a new Claude Code session so it picks up the hook.";
+      void vscode.window.showInformationMessage(`${label} hook installed in ${file}.${followUp}`);
+    } catch (error) {
+      const message = this.errorText(error);
+      this.log(`${label} hook install failed: ${message}`);
+      void vscode.window.showErrorMessage(`Could not install the ${label} hook: ${message}`);
+    }
+  }
+
+  private async removeAgentHooks(): Promise<void> {
+    try {
+      const files = await removeAgentHooks();
+      if (files.length === 0) {
+        void vscode.window.showInformationMessage("No Claude Code or Codex Mommy Vibes hooks were installed.");
+        return;
+      }
+      this.log(`agent hooks removed from ${files.join(", ")}`);
+      void vscode.window.showInformationMessage(`Removed Mommy Vibes hooks from ${files.join(", ")}.`);
+    } catch (error) {
+      const message = this.errorText(error);
+      this.log(`agent hook removal failed: ${message}`);
+      void vscode.window.showErrorMessage(`Could not remove the agent hooks: ${message}`);
+    }
+  }
+
   private async showMenu(): Promise<void> {
     const muted = Date.now() < this.mutedUntil;
     const items: Array<vscode.QuickPickItem & { action: string }> = [
@@ -319,6 +356,9 @@ export class MommyController implements vscode.Disposable {
       { label: "$(comment) Replay last pack", action: "last" },
       { label: "$(beaker) Simulate a voice pack", action: "simulate" },
       { label: "$(plug) Install OpenCode bridge", action: "bridge" },
+      { label: "$(terminal) Install Claude Code hook", action: "claude" },
+      { label: "$(terminal) Install Codex hook", action: "codex" },
+      { label: "$(trash) Remove Claude/Codex hooks", action: "remove-hooks" },
       { label: "$(output) Open transcript", action: "transcript" },
       { label: "$(gear) Settings", action: "settings" },
       { label: "$(info) Diagnostics", action: "diagnostics" },
@@ -343,6 +383,12 @@ export class MommyController implements vscode.Disposable {
         return this.simulate();
       case "bridge":
         return this.installBridge();
+      case "claude":
+        return this.installAgentHook("claude-code");
+      case "codex":
+        return this.installAgentHook("codex");
+      case "remove-hooks":
+        return this.removeAgentHooks();
       case "transcript":
         this.output.show(true);
         return;
@@ -356,6 +402,7 @@ export class MommyController implements vscode.Disposable {
 
   private async showDiagnostics(): Promise<void> {
     const bridge = await bridgeStatus();
+    const agentHooks = await agentHookStatus();
     const config = readPackConfig();
     const lines = [
       `enabled: ${this.settings.enabled}`,
@@ -366,6 +413,9 @@ export class MommyController implements vscode.Disposable {
       `gap: ${config.gapMs}ms`,
       `naughty chance: ${config.naughtyChance}`,
       `bridge: ${bridge}`,
+      `claude code hook: ${agentHooks.claude ? "installed" : "missing"}`,
+      `codex hook: ${agentHooks.codex ? "installed" : "missing"}`,
+      `codex hooks file: ${codexHooksFile()}`,
       `spool: ${spoolDir}`,
       `muted: ${Date.now() < this.mutedUntil}`,
       `playing: ${this.playing}`,

@@ -5,3 +5,5 @@ export * from "./notable.js";
 export * from "./templates.js";
 export * from "./persona.js";
 export * from "./voicepack.js";
+export * from "./classify.js";
+export * from "./events.js";

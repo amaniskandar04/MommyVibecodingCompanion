@@ -12,6 +12,7 @@ import { appendFile, mkdir, readFile, readdir, rename, stat, unlink, writeFile }
 import { homedir } from "node:os";
 import { join } from "node:path";
 import {
+  categoryForSignals,
   evaluateNotability,
   extractSpeechSummary,
   mergeSettings,
@@ -192,30 +193,6 @@ function extractTurn(messages, session, interruptReason) {
   };
 }
 
-function categoryFor(signals, evaluation) {
-  if (
-    signals.outcome === "failed" ||
-    signals.testFailed ||
-    signals.buildFailed ||
-    (signals.failedTools > 0 && signals.successfulTools === 0)
-  ) {
-    return { category: "comfort", trigger: "turn-failed" };
-  }
-  if (signals.testPassed || signals.buildPassed) {
-    return { category: "success", trigger: "test-pass" };
-  }
-  if (signals.commits > 0 || signals.edits >= 3) {
-    return { category: "milestone", trigger: "milestone" };
-  }
-  if (signals.durationMs >= 90_000) {
-    return { category: "checkin", trigger: "long-turn" };
-  }
-  if (evaluation?.trigger === "milestone") {
-    return { category: "milestone", trigger: "milestone" };
-  }
-  return { category: "success", trigger: "test-pass" };
-}
-
 async function prune(eventsDir, keep) {
   try {
     const names = (await readdir(eventsDir)).filter((name) => name.endsWith(".json")).sort();
@@ -285,7 +262,7 @@ export default Plugin.define({
         const evaluation = evaluateNotability(turn.signals);
         if (settings.trigger.notableOnly && !evaluation.notable) return;
 
-        const { category, trigger } = categoryFor(turn.signals, evaluation);
+        const { category, trigger } = categoryForSignals(turn.signals, evaluation);
 
         await writeEvent(spool, {
           sessionID,

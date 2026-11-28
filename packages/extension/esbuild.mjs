@@ -14,6 +14,7 @@ const shared = {
 
 async function build() {
   await mkdir("dist/bridge", { recursive: true });
+  await mkdir("dist/adapter", { recursive: true });
 
   await esbuild.build({
     ...shared,
@@ -35,6 +36,17 @@ async function build() {
   });
 
   await cp("../bridge/index.ts", "dist/bridge/index.ts").catch(() => {});
+
+  await esbuild.build({
+    bundle: true,
+    platform: "node",
+    target: "node18",
+    format: "esm",
+    sourcemap: false,
+    logLevel: "info",
+    entryPoints: ["../adapter/src/index.ts"],
+    outfile: "dist/adapter/mommy-emit.mjs",
+  });
 }
 
 await build();

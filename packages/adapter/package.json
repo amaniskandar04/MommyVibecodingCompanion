@@ -1,0 +1,16 @@
+{
+  "name": "@mommyvibes/adapter",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Tiny hook adapter that turns Claude Code / Codex turn-complete events into Mommy Vibes spool events.",
+  "bin": {
+    "mommy-emit": "./dist/mommy-emit.mjs"
+  },
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "@mommyvibes/core": "0.2.0"
+  }
+}

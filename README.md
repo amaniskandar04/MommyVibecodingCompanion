@@ -1,8 +1,8 @@
 # Mommy Vibes
 
-A local, flirty voice companion for OpenCode sessions in VS Code.
+A local, flirty voice companion for OpenCode, Claude Code, and Codex sessions in VS Code.
 
-OpenCode finishes a turn -> a small bridge plugin classifies it (`success`, `comfort`, `milestone`, `checkin`) -> the extension plays a random **pack of pre-rendered lines** in Mommy's voice. No LLM, no TTS at runtime, no tokens, no model download.
+Your coding agent finishes a turn -> a small adapter classifies it (`success`, `comfort`, `milestone`, `checkin`) -> the extension plays a random **pack of pre-rendered lines** in Mommy's voice. No LLM, no TTS at runtime, no tokens, no model download.
 
 ## Install from GitHub
 
@@ -45,6 +45,61 @@ The extension is not on the VS Code Marketplace yet. The GitHub VSIX is the supp
 
 The bridge writes one small entry into `~/.config/opencode/opencode.jsonc` and backs it up first. OpenCode reloads config live.
 
+## Claude Code and Codex
+
+The extension is agent-agnostic: it watches `~/.mommyvibes/events/`. Each agent only needs a small hook that writes one event.
+
+1. Command Palette -> **Mommy Vibes: Install Claude Code Hook** and/or **Mommy Vibes: Install Codex Hook**.
+2. Start a new agent session. In Codex, run `/hooks` once and trust the Mommy Vibes hook.
+3. Finish a turn; a pack plays.
+
+Where the hook is written:
+
+| Agent | File | Hook |
+|---|---|---|
+| Claude Code | `~/.claude/settings.json` | `hooks.Stop` |
+| Codex | `~/.codex/hooks.json` (or `$CODEX_HOME/hooks.json`) | `hooks.Stop` |
+
+Both call:
+
+```text
+node "~/.mommyvibes/adapter/mommy-emit.mjs" --tool claude-code
+node "~/.mommyvibes/adapter/mommy-emit.mjs" --tool codex
+```
+
+Node 18+ must be on `PATH` (Claude Code and Codex both need it). Existing settings are preserved, and a `*.mommyvibes.bak` copy is made before each edit. VS Code must be open so the extension can play the pack.
+
+**Manual config.** Claude Code:
+
+```json
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"C:/Users/you/.mommyvibes/adapter/mommy-emit.mjs\" --tool claude-code",
+            "timeout": 10,
+            "async": true
+          }
+        ]
+      }
+    ]
+  }
+}
+```
+
+Codex uses the same shape in `~/.codex/hooks.json`.
+
+**Outcome-aware packs:** Claude Code's transcript is parsed for tool results, so a failing test run becomes `comfort` and a passing one becomes `success`. Codex uses text-based classification (tests/build/failure words) because its transcript format is not a stable interface. Any other agent can emit directly:
+
+```bash
+node ~/.mommyvibes/adapter/mommy-emit.mjs --tool generic --category milestone
+```
+
+Use **Mommy Vibes: Remove Claude/Codex Hooks** to undo both hook edits.
+
 ## What it does
 
 - **105 pre-rendered lines**, 24kHz 16-bit WAV:
@@ -80,8 +135,11 @@ The pack was rendered offline from a 21.8s reference with Pocket TTS HQ. Pocket 
 | Mute for 1 Hour | Silence |
 | Test Voice Pack | Play a success pack |
 | Replay Last Pack | Replay the previous selection |
-| Simulate a Voice Pack | Play a category pack without OpenCode |
+| Simulate a Voice Pack | Play a category pack without an agent |
 | Install OpenCode Bridge | Add/repair the plugin entry |
+| Install Claude Code Hook | Add the `Stop` hook to `~/.claude/settings.json` |
+| Install Codex Hook | Add the `Stop` hook to `~/.codex/hooks.json` |
+| Remove Claude/Codex Hooks | Remove Mommy's hook entries only |
 | Open Transcript | Pack IDs/text + bridge status |
 
 ## Storage
@@ -134,7 +192,8 @@ Use a reference you own or have explicit permission to use. Do not publish a voi
 ## Privacy
 
 - No cloud calls at runtime.
-- The bridge only writes a short event under `~/.mommyvibes/`.
+- The adapters only write a short event under `~/.mommyvibes/`.
+- Claude Code's local transcript is read only to detect pass/fail tool results; nothing is copied into the event beyond a short summary.
 - No code, prompts, or text are sent anywhere.
 
 ## License
