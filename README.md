@@ -1,8 +1,10 @@
-# Mommy Vibes
+# Mommy Vibecoding Companion
 
-A local, flirty voice companion for OpenCode, Claude Code, and Codex sessions in VS Code.
+A local, flirty voice companion to hype you up. For OpenCode, Claude Code, and Codex sessions in VS Code. Tested only on OpenCode.
 
 Your coding agent finishes a turn -> a small adapter classifies it (`success`, `comfort`, `milestone`, `checkin`) -> the extension plays a random **pack of pre-rendered lines** in Mommy's voice. No LLM, no TTS at runtime, no tokens, no model download.
+
+Basically, Mommy sports you on every step of the way.
 
 ## Install from GitHub
 
