@@ -22,7 +22,7 @@ https://github.com/amaniskandar04/MommyVibecodingCompanion/releases/latest/downl
 **Option B - Windows one-liner:**
 
 ```powershell
-irm https://raw.githubusercontent.com/amaniskandar04/MommyVibecodingCompanion/main/install.ps1 | iex
+irm https://github.com/amaniskandar04/MommyVibecodingCompanion/releases/latest/download/install.ps1 | iex
 ```
 
 It downloads the latest VSIX and runs `code --install-extension`.
@@ -30,7 +30,7 @@ It downloads the latest VSIX and runs `code --install-extension`.
 **Option C - macOS / Linux:**
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/amaniskandar04/MommyVibecodingCompanion/main/install.sh | bash
+curl -fsSL https://github.com/amaniskandar04/MommyVibecodingCompanion/releases/latest/download/install.sh | bash
 ```
 
 Windows is the tested platform. macOS/Linux audio uses `afplay`/`paplay` and is best-effort for now.

@@ -1,4 +1,4 @@
-name: Release
+﻿name: Release
 
 on:
   push:
@@ -31,5 +31,9 @@ jobs:
       - name: Create release
         uses: softprops/action-gh-release@v2
         with:
-          files: packages/extension/mommyvibes.vsix
+          files: |
+            packages/extension/mommyvibes.vsix
+            install.ps1
+            install.sh
           generate_release_notes: true
+

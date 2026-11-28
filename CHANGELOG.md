@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.0
+## 0.1.1`n`n- Fix the Windows installer exit code; installers are now release assets.`n`n## 0.1.0
 
 - Initial release.
 - 105 pre-rendered lines in the doting Mommy persona.

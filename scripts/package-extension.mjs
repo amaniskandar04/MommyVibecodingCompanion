@@ -41,10 +41,11 @@ execFileSync(
   { cwd: stage, stdio: "inherit", shell: true },
 );
 
-const vsix = join(stage, "mommyvibes-0.1.0.vsix");
-await cp(vsix, join(extensionDir, "mommyvibes-0.1.0.vsix"));
+const vsix = join(stage, `mommyvibes-${source.version}.vsix`);
+await cp(vsix, join(extensionDir, `mommyvibes-${source.version}.vsix`));
 await cp(vsix, join(extensionDir, "mommyvibes.vsix"));
 console.log("wrote", join(extensionDir, "mommyvibes.vsix"));
+
 
 
 

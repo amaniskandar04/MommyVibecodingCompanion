@@ -11,7 +11,7 @@ Download the latest VSIX from [Releases](https://github.com/amaniskandar04/Mommy
 Windows one-liner:
 
 ```powershell
-irm https://raw.githubusercontent.com/amaniskandar04/MommyVibecodingCompanion/main/install.ps1 | iex
+irm https://github.com/amaniskandar04/MommyVibecodingCompanion/releases/latest/download/install.ps1 | iex
 ```
 
 After installing:
