@@ -67,7 +67,7 @@ node "~/.mommyvibes/adapter/mommy-emit.mjs" --tool claude-code
 node "~/.mommyvibes/adapter/mommy-emit.mjs" --tool codex
 ```
 
-Node 18+ must be on `PATH` (Claude Code and Codex both need it). Existing settings are preserved, and a `*.mommyvibes.bak` copy is made before each edit. VS Code must be open so the extension can play the pack.
+Node.js 18 or newer must be installed and on your `PATH` (Claude Code and Codex both need it). Existing settings are preserved, and a `*.mommyvibes.bak` copy is made before each edit. VS Code must be open so the extension can play the pack.
 
 **Manual config.** Claude Code:
 
