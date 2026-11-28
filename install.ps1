@@ -24,9 +24,6 @@ if (-not $codeCmd) {
 Write-Host "Installing $vsix..."
 & $codeCmd --install-extension $vsix --force
 
-# Remove the old development ID if it is still present.
-& $codeCmd --uninstall-extension local.mommyvibes 2>$null | Out-Null
-
 Write-Host ""
 Write-Host "Installed. In VS Code:"
 Write-Host "  1. Command Palette -> 'Mommy Vibes: Install OpenCode Bridge'"

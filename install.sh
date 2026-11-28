@@ -19,7 +19,6 @@ fi
 
 echo "Installing $TMP..."
 "$CODE_BIN" --install-extension "$TMP" --force
-"$CODE_BIN" --uninstall-extension local.mommyvibes >/dev/null 2>&1 || true
 
 echo ""
 echo "Installed. In VS Code:"
